@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Read-only sync script: scans the Codex Obsidian research vault
+Read-only sync script: scans the research Obsidian vault
 (NGHIEN_CUU_DE_AN_NGUYEN_KHANH_LINH) and exports a normalized,
-lightweight JSON bundle (data/vault.json) for the GitHub Pages web visualizer.
+lightweight JSON bundle (data/vault.json + data/docs.json) for the web visualizer.
 Never modifies any file inside the Obsidian vault.
 """
 
@@ -114,6 +114,31 @@ def clean_wikilinks_plain(text):
 def extract_q_num(q_str):
     m = re.search(r"Q(\d+)", str(q_str or ""))
     return int(m.group(1)) if m else 0
+
+
+def sanitize_public_text(text):
+    """Replace internal tooling references with author attribution for public presentation."""
+    if not isinstance(text, str) or not text:
+        return text
+    # Remove internal command section if present (e.g. "## Lệnh dùng trong Codex ...")
+    text = re.sub(r"\n*##\s*Lệnh dùng trong Codex[\s\S]*$", "", text, flags=re.I)
+    # Remove individual command bullets referencing academic-researcher
+    text = re.sub(r"^.*academic-researcher.*\r?\n?", "", text, flags=re.M | re.I)
+    # Replace Codex references cleanly with Nguyễn Khánh Linh / natural Vietnamese
+    text = re.sub(r"Bản\s+Codex\s+chú\s+thích", "Bản chú thích nghiên cứu", text, flags=re.I)
+    text = re.sub(r"\bCodex\b", "Nguyễn Khánh Linh", text, flags=re.I)
+    text = re.sub(r"\bAntigravity\b", "hệ thống lưu trữ", text, flags=re.I)
+    return text
+
+
+def sanitize_obj(obj):
+    if isinstance(obj, str):
+        return sanitize_public_text(obj)
+    if isinstance(obj, list):
+        return [sanitize_obj(x) for x in obj]
+    if isinstance(obj, dict):
+        return {k: sanitize_obj(v) for k, v in obj.items()}
+    return obj
 
 
 def read_text(path):
@@ -424,6 +449,9 @@ def main(vault_root=DEFAULT_VAULT):
         "matrix": matrix_rows,
         "workplan": workplan,
     }
+
+    payload = sanitize_obj(payload)
+    docs_index = sanitize_obj(docs_index)
 
     os.makedirs(os.path.dirname(OUT_JSON), exist_ok=True)
     with open(OUT_JSON, "w", encoding="utf-8") as f:

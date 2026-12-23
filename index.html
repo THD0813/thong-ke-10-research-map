@@ -29,7 +29,7 @@
       </div>
 
       <div class="header-status">
-        <span class="sync-pill" id="sync-badge" title="Dữ liệu đồng bộ tự động từ kho Obsidian của Codex">
+        <span class="sync-pill" id="sync-badge" title="Dữ liệu đồng bộ từ hồ sơ nghiên cứu của Nguyễn Khánh Linh">
           <span class="dot" aria-hidden="true"></span>
           Đang tải dữ liệu...
         </span>
@@ -66,7 +66,7 @@
         <div class="hero-header">
           <div>
             <span class="eyebrow">Hiểu toàn bộ nghiên cứu trong 60 giây</span>
-            <h2>Codex đã tìm ra điều gì mới cho đề án của bạn?</h2>
+            <h2>Những phát hiện mới của Nguyễn Khánh Linh qua quá trình nghiên cứu</h2>
           </div>
           <button type="button" class="btn-secondary" id="btn-open-latest-verdict">
             Đọc nguyên văn mốc mới nhất
@@ -140,7 +140,7 @@
     <section id="view-timeline" class="view-section" hidden>
       <div class="section-intro">
         <h2>Hành trình nghiên cứu từng bước (tự động cập nhật từ Obsidian)</h2>
-        <p>Mỗi cột mốc <code>Q</code> là một vòng nghiên cứu hoàn chỉnh của Codex: đặt câu hỏi → tìm tài liệu PDF → tô sáng trích dẫn → rút ra luận điểm → phản biện lại chính mình. Bấm vào bất kỳ phiếu nào để đọc nguyên văn.</p>
+        <p>Mỗi cột mốc <code>Q</code> là một vòng nghiên cứu hoàn chỉnh của Nguyễn Khánh Linh: đặt câu hỏi → tìm tài liệu PDF → tô sáng trích dẫn → rút ra luận điểm → tự phản biện và đối chiếu lại. Bấm vào bất kỳ phiếu nào để đọc nguyên văn.</p>
       </div>
 
       <div class="filter-bar">
@@ -211,7 +211,7 @@
 
         <aside class="inspector-panel" id="net-inspector" aria-label="Chi tiết mục đang chọn">
           <div class="inspector-empty">
-            <p><strong>Bấm vào 1 mục bất kỳ</strong> ở 4 cột bên trái để xem giải thích ngắn gọn, đoạn trích dẫn gốc, số trang PDF và mở nguyên văn phiếu Codex.</p>
+            <p><strong>Bấm vào 1 mục bất kỳ</strong> ở 4 cột bên trái để xem giải thích ngắn gọn, đoạn trích dẫn gốc, số trang PDF và mở nguyên văn phiếu nghiên cứu.</p>
           </div>
         </aside>
       </div>
@@ -221,7 +221,7 @@
     <section id="view-sandbox" class="view-section" hidden>
       <div class="section-intro">
         <h2>5 Biện pháp Chương 2 &amp; Bài thử tương tác trực tiếp</h2>
-        <p>Thay vì đọc lý thuyết khô khan, bạn hãy <strong>bấm đổi dữ liệu ngay bên dưới</strong> để trải nghiệm chính các bài toán kiểm chứng mà Codex thiết kế ở <code>Q25</code> và <code>Q26</code>.</p>
+        <p>Thay vì đọc lý thuyết khô khan, bạn hãy <strong>bấm đổi dữ liệu ngay bên dưới</strong> để trải nghiệm trực tiếp các bài toán kiểm chứng được thiết kế ở <code>Q25</code> và <code>Q26</code>.</p>
       </div>
 
       <div class="card sandbox-card">
@@ -322,7 +322,7 @@
                 <th scope="col">Tên công việc</th>
                 <th scope="col">Đợt</th>
                 <th scope="col">Trạng thái</th>
-                <th scope="col">Xử lý hiện tại (Codex)</th>
+                <th scope="col">Tiến độ xử lý hiện tại</th>
                 <th scope="col">Thao tác</th>
               </tr>
             </thead>
@@ -335,17 +335,17 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>Tự động trích xuất read-only từ kho Obsidian <code>NGHIEN_CUU_DE_AN_NGUYEN_KHANH_LINH</code> · Không sửa đổi tài liệu gốc · Không công khai file PDF bản quyền.</p>
+      <p>Hồ sơ nghiên cứu đề án thạc sĩ · Nguyễn Khánh Linh · Trường Đại học Sư phạm Hà Nội 2 · Không công khai file PDF bản quyền.</p>
       <p id="footer-meta"></p>
     </div>
   </footer>
 
-  <!-- Native accessible modal dialog for reading original Codex Obsidian notes -->
+  <!-- Native accessible modal dialog for reading research notes -->
   <dialog id="doc-modal" class="doc-modal" closedby="any" aria-labelledby="modal-title">
     <div class="modal-shell">
       <div class="modal-header">
         <div>
-          <span class="modal-eyebrow" id="modal-eyebrow">Phiếu gốc Obsidian</span>
+          <span class="modal-eyebrow" id="modal-eyebrow">Phiếu nghiên cứu</span>
           <h1 class="modal-title" id="modal-title">Chi tiết tài liệu</h1>
         </div>
         <form method="dialog">

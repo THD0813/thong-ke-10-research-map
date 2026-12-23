@@ -2,7 +2,7 @@
 set -euo pipefail
 
 cd "$(dirname "$0")"
-echo "1/3 · Đang đọc kho Obsidian của Codex (read-only)..."
+echo "1/3 · Đang đọc kho hồ sơ nghiên cứu (read-only)..."
 python3 scripts/sync_vault.py
 
 echo "2/3 · Kiểm tra thay đổi..."

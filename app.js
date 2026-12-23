@@ -122,7 +122,7 @@ function renderAll() {
   document.getElementById("meta-subtitle").textContent =
     `Đề án Thạc sĩ · ${meta.author} · ${meta.institution} · ${meta.supervisors}`;
   document.getElementById("sync-badge").innerHTML =
-    `<span class="dot" aria-hidden="true"></span>Đồng bộ Obsidian · ${esc(meta.latest_milestone)} · Ma trận ${esc(meta.matrix_version)} (${esc(meta.synced_at)})`;
+    `<span class="dot" aria-hidden="true"></span>Hồ sơ nghiên cứu · ${esc(meta.latest_milestone)} · Ma trận ${esc(meta.matrix_version)} (${esc(meta.synced_at)})`;
   document.getElementById("footer-meta").textContent =
     `Nguồn: ${meta.matrix_file} · Cập nhật lúc ${meta.synced_at}`;
 
@@ -806,7 +806,7 @@ function renderMarkdown(md) {
 
 async function openDocModal(docId) {
   const modal = document.getElementById("doc-modal");
-  document.getElementById("modal-eyebrow").textContent = "Đang tải phiếu Obsidian...";
+  document.getElementById("modal-eyebrow").textContent = "Đang tải phiếu nghiên cứu...";
   document.getElementById("modal-title").textContent = docId;
   document.getElementById("modal-meta").innerHTML = "";
   document.getElementById("modal-body").innerHTML = "<p>Đang tải nội dung nguyên văn...</p>";

@@ -4,8 +4,8 @@ Trang web trực quan hóa tự động kho nghiên cứu Obsidian (`NGHIEN_CUU_
 > **Dạy học theo dự án chủ đề Thống kê lớp 10 theo hướng phát triển năng lực sử dụng công cụ và phương tiện học toán**
 > — Học viên: Nguyễn Khánh Linh · Trường ĐHSP Hà Nội 2 · GVHD: GS.TS. Trần Trung & TS. Phạm Thanh Tâm
 
-## Cơ chế tự động đồng bộ
-Mỗi khi Codex hoàn thành mốc nghiên cứu mới (`Q28, Q29...`) hoặc cập nhật bảng `Ma_tran_vXX.csv` trong Obsidian, chỉ cần chạy đúng 1 lệnh:
+## Cơ chế cập nhật dữ liệu
+Mỗi khi bổ sung mốc nghiên cứu mới (`Q28, Q29...`) hoặc cập nhật bảng `Ma_tran_vXX.csv` trong hồ sơ Obsidian, chỉ cần chạy đúng 1 lệnh:
 
 ```bash
 ./sync_to_web.sh
