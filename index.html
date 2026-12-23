@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bản đồ Trực quan Nghiên cứu · Đề án Thống kê lớp 10</title>
+  <meta name="description" content="Trang web trực quan hóa tự động kho nghiên cứu Obsidian của đề án thạc sĩ: Dạy học theo dự án chủ đề Thống kê lớp 10 theo hướng phát triển năng lực sử dụng công cụ và phương tiện học toán." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Chuyển tới nội dung chính</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-title">Bản đồ Nghiên cứu · Thống kê lớp 10</h1>
+          <p class="brand-sub" id="meta-subtitle">Đề án Thạc sĩ · Nguyễn Khánh Linh · ĐHSP Hà Nội 2</p>
+        </div>
+      </div>
+
+      <div class="header-status">
+        <span class="sync-pill" id="sync-badge" title="Dữ liệu đồng bộ tự động từ kho Obsidian của Codex">
+          <span class="dot" aria-hidden="true"></span>
+          Đang tải dữ liệu...
+        </span>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="Điều hướng các màn hình nghiên cứu">
+      <div class="container nav-scroll">
+        <button type="button" class="nav-btn is-active" data-view="overview" aria-current="page">
+          1. Tổng quan dễ hiểu
+        </button>
+        <button type="button" class="nav-btn" data-view="timeline">
+          2. Hành trình Q07–Q27+
+        </button>
+        <button type="button" class="nav-btn" data-view="network">
+          3. Mạng lưới Truy vết
+        </button>
+        <button type="button" class="nav-btn" data-view="sandbox">
+          4. 5 Biện pháp &amp; Bài thử
+        </button>
+        <button type="button" class="nav-btn" data-view="workplan">
+          5. Tiến độ Đề án
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="container main-content">
+    <!-- ==================== VIEW 1: OVERVIEW ==================== -->
+    <section id="view-overview" class="view-section">
+      <div class="kpi-grid" id="kpi-grid" aria-label="Thống kê tổng hợp từ kho Obsidian"></div>
+
+      <div class="hero-card">
+        <div class="hero-header">
+          <div>
+            <span class="eyebrow">Hiểu toàn bộ nghiên cứu trong 60 giây</span>
+            <h2>Codex đã tìm ra điều gì mới cho đề án của bạn?</h2>
+          </div>
+          <button type="button" class="btn-secondary" id="btn-open-latest-verdict">
+            Đọc nguyên văn mốc mới nhất
+          </button>
+        </div>
+
+        <div class="evolution-grid">
+          <article class="evo-step">
+            <span class="evo-tag">Giai đoạn 1 · Q07–Q23</span>
+            <h3>Khởi đầu: Học sinh tự chọn công cụ</h3>
+            <p>Khảo sát tài liệu quốc tế và trong nước, đối chiếu Thông tư 32/2018 (tr. 14–15). Xác định trọng tâm là <strong>Biểu hiện 3</strong>: không chỉ bấm máy theo lệnh mà biết chọn và đánh giá công cụ.</p>
+          </article>
+          <article class="evo-step is-amber">
+            <span class="evo-tag">Giai đoạn 2 · Q24–Q25</span>
+            <h3>Phản biện: Tự chọn công cụ đã có tiền lệ!</h3>
+            <p>Tìm thấy các nghiên cứu (Fuglestad 2005; Shin &amp; Kazerouni 2024) đã cho người học tự chọn công cụ và tự tạo ca thử. Vì vậy nâng câu hỏi lên: <strong>tự tạo phép kiểm phân biệt 2 cách làm ra cùng đáp số</strong>.</p>
+          </article>
+          <article class="evo-step is-teal">
+            <span class="evo-tag">Giai đoạn 3 · Q26–Q27 (Hiện tại)</span>
+            <h3>Điểm mới sắc nét nhất: Tự biết giới hạn phép kiểm</h3>
+            <p>Trước khi thầy cô chỉ ra chỗ yếu, <strong>chính học sinh có tự nhận ra lời cam kết nào vượt quá bằng chứng mình vừa tạo</strong> và biết điều chỉnh khi bàn giao cho người khác hay không?</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="two-col-grid">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <span class="eyebrow">Sơ đồ 8 bước của 1 học sinh</span>
+              <h3>Hành trình từ tự chọn công cụ đến tự đánh giá phép kiểm</h3>
+            </div>
+          </div>
+          <p class="muted-note">Bấm vào từng bước để xem giải thích ngắn gọn và vai trò của học sinh.</p>
+          <div class="steps-flow" id="steps-flow"></div>
+          <div class="step-explain" id="step-explain" aria-live="polite"></div>
+        </div>
+
+        <div class="card verdict-card">
+          <div class="card-head">
+            <div>
+              <span class="eyebrow" id="latest-q-eyebrow">Phán quyết mới nhất từ Obsidian</span>
+              <h3 id="latest-q-title">Đang tải...</h3>
+            </div>
+          </div>
+          <div class="callout callout-important" id="latest-q-verdict"></div>
+          <div class="mini-example">
+            <h4>Ví dụ 10 giây để hiểu ngay:</h4>
+            <p>Hai học sinh cùng thử bộ số <code>10, 10, 10, 14</code> và cùng tính ra phương sai bằng <strong>3</strong>. Cách tính đúng (chia <code>n</code>) và cách tính sai ẩn (gõ cứng <code>luôn chia 4</code>) <strong>đều ra 3!</strong></p>
+            <p>Nếu học sinh chỉ dựa vào số 3 để kết luận <em>“lô nào cũng dùng được”</em> là kết luận quá phạm vi. Phải thử đổi sang bộ 3 số <code>2, 2, 8</code> mới vạch trần được lỗi chia cố định 4.</p>
+            <button type="button" class="btn-primary btn-sm" data-goto="sandbox">
+              Bấm thử trực tiếp bài toán này →
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <span class="eyebrow">Dòng thời gian tóm tắt</span>
+            <h3>Các cột mốc lớn của quá trình nghiên cứu</h3>
+          </div>
+          <button type="button" class="btn-link" data-goto="timeline">Xem chi tiết tất cả các mốc →</button>
+        </div>
+        <div class="mini-timeline" id="overview-timeline"></div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: TIMELINE ==================== -->
+    <section id="view-timeline" class="view-section" hidden>
+      <div class="section-intro">
+        <h2>Hành trình nghiên cứu từng bước (tự động cập nhật từ Obsidian)</h2>
+        <p>Mỗi cột mốc <code>Q</code> là một vòng nghiên cứu hoàn chỉnh của Codex: đặt câu hỏi → tìm tài liệu PDF → tô sáng trích dẫn → rút ra luận điểm → phản biện lại chính mình. Bấm vào bất kỳ phiếu nào để đọc nguyên văn.</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="pill-group" id="timeline-filter">
+          <button type="button" class="pill is-active" data-tfilter="all">Tất cả các mốc</button>
+          <button type="button" class="pill" data-tfilter="recent">Giai đoạn mới nhất (Q22–Q27+)</button>
+          <button type="button" class="pill" data-tfilter="early">Giai đoạn nền tảng (Q07–Q21)</button>
+        </div>
+      </div>
+
+      <div class="timeline-list" id="timeline-list"></div>
+    </section>
+
+    <!-- ==================== VIEW 3: TRACEABILITY NETWORK ==================== -->
+    <section id="view-network" class="view-section" hidden>
+      <div class="section-intro">
+        <h2>Mạng lưới Truy vết Tri thức (4 cột trực quan)</h2>
+        <p>Mọi câu viết trong đề án đều truy ngược được tới đúng <strong>Luận điểm (LD) → Bằng chứng tô sáng (H) → Trang PDF gốc (TL)</strong>. Bấm vào bất kỳ ô nào ở bất kỳ cột nào để làm sáng toàn bộ dây liên kết của nó.</p>
+      </div>
+
+      <div class="network-toolbar">
+        <div class="search-box">
+          <label for="net-search" class="sr-only">Tìm mã luận điểm, nguồn PDF hoặc từ khóa</label>
+          <input id="net-search" type="search" placeholder="Tìm nhanh: LD094, TL57, phương sai, trung vị, Fuglestad..." />
+        </div>
+        <div class="pill-group" id="net-scope-pills"></div>
+        <button type="button" class="btn-secondary btn-sm" id="net-reset">Bỏ chọn lọc</button>
+      </div>
+
+      <div class="network-workspace">
+        <div class="network-columns">
+          <div class="net-col">
+            <div class="net-col-head">
+              <span class="col-dot dot-blue"></span>
+              <h3>1. Nguồn PDF</h3>
+              <span class="col-count" id="cnt-col-src">0</span>
+            </div>
+            <div class="net-col-list" id="col-sources"></div>
+          </div>
+
+          <div class="net-col">
+            <div class="net-col-head">
+              <span class="col-dot dot-amber"></span>
+              <h3>2. Bằng chứng tô sáng</h3>
+              <span class="col-count" id="cnt-col-ev">0</span>
+            </div>
+            <div class="net-col-list" id="col-evidences"></div>
+          </div>
+
+          <div class="net-col">
+            <div class="net-col-head">
+              <span class="col-dot dot-teal"></span>
+              <h3>3. Luận điểm</h3>
+              <span class="col-count" id="cnt-col-ld">0</span>
+            </div>
+            <div class="net-col-list" id="col-claims"></div>
+          </div>
+
+          <div class="net-col">
+            <div class="net-col-head">
+              <span class="col-dot dot-navy"></span>
+              <h3>4. Vị trí trong Đề án</h3>
+              <span class="col-count" id="cnt-col-sec">0</span>
+            </div>
+            <div class="net-col-list" id="col-sections"></div>
+          </div>
+        </div>
+
+        <aside class="inspector-panel" id="net-inspector" aria-label="Chi tiết mục đang chọn">
+          <div class="inspector-empty">
+            <p><strong>Bấm vào 1 mục bất kỳ</strong> ở 4 cột bên trái để xem giải thích ngắn gọn, đoạn trích dẫn gốc, số trang PDF và mở nguyên văn phiếu Codex.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 4: 5 MEASURES & INTERACTIVE SANDBOX ==================== -->
+    <section id="view-sandbox" class="view-section" hidden>
+      <div class="section-intro">
+        <h2>5 Biện pháp Chương 2 &amp; Bài thử tương tác trực tiếp</h2>
+        <p>Thay vì đọc lý thuyết khô khan, bạn hãy <strong>bấm đổi dữ liệu ngay bên dưới</strong> để trải nghiệm chính các bài toán kiểm chứng mà Codex thiết kế ở <code>Q25</code> và <code>Q26</code>.</p>
+      </div>
+
+      <div class="card sandbox-card">
+        <div class="subtabs" role="tablist" aria-label="Chọn bài thử tương tác">
+          <button type="button" role="tab" id="tab-var" aria-selected="true" class="subtab-btn">
+            Bài thử E · Phương sai (Chia n hay luôn chia 4?)
+          </button>
+          <button type="button" role="tab" id="tab-med" aria-selected="false" class="subtab-btn">
+            Bài thử Trung vị · Đảo thứ tự có đủ kiểm tra không?
+          </button>
+        </div>
+
+        <!-- Panel 1: Variance Sandbox -->
+        <div role="tabpanel" id="panel-var" aria-labelledby="tab-var" class="subtab-panel">
+          <div class="sandbox-inner">
+            <div class="sandbox-explain">
+              <h3>Tình huống thực tế (từ <code>Q26_Phep_kiem</code>):</h3>
+              <p>Học sinh cần bàn giao cách tính <strong>phương sai theo SGK Toán 10</strong> (chia cho <code>n</code>) cho nhiều đợt đo có số lượng thay đổi. Dữ liệu ban đầu là <code>10, 10, 10, 10</code>. Hãy bấm lần lượt các phép thử bên dưới (hoặc tự gõ dãy số của bạn) để xem phép kiểm nào <strong>tách được lỗi ẩn</strong>!</p>
+            </div>
+
+            <div class="preset-bar">
+              <span>Chọn nhanh phép thử:</span>
+              <button type="button" class="preset-btn is-active" data-var="10, 10, 10, 10">1. Ban đầu (10, 10, 10, 10)</button>
+              <button type="button" class="preset-btn" data-var="10, 10, 10, 14">2. Đổi 1 số (10, 10, 10, 14)</button>
+              <button type="button" class="preset-btn" data-var="2, 2, 8">3. Đổi cỡ mẫu n=3 (2, 2, 8)</button>
+              <button type="button" class="preset-btn" data-var="2, 2, 4">4. Thử lẻ (2, 2, 4)</button>
+            </div>
+
+            <div class="custom-input-row">
+              <label for="var-input">Hoặc tự nhập dãy số (cách nhau bằng dấu phẩy):</label>
+              <input id="var-input" type="text" value="10, 10, 10, 10" />
+            </div>
+
+            <div class="sandbox-results" id="var-results"></div>
+            <div class="sandbox-verdict" id="var-verdict" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <!-- Panel 2: Median Sandbox -->
+        <div role="tabpanel" id="panel-med" aria-labelledby="tab-med" class="subtab-panel" hidden>
+          <div class="sandbox-inner">
+            <div class="sandbox-explain">
+              <h3>Tình huống thực tế (từ <code>Q26_Phep_kiem</code>):</h3>
+              <p>Học sinh cần báo cáo <strong>trung vị</strong> của 5 lượt đo mỗi ngày. Hôm nay dãy số là <code>3, 5, 7, 9, 11</code>. Nếu một em chỉ <em>đảo thứ tự các số</em> để kiểm tra, liệu có phát hiện được lỗi bấm nhầm sang <strong>Trung bình cộng</strong> không?</p>
+            </div>
+
+            <div class="preset-bar">
+              <span>Chọn nhanh phép thử:</span>
+              <button type="button" class="preset-btn is-active" data-med="3, 5, 7, 9, 11">1. Ban đầu (3, 5, 7, 9, 11)</button>
+              <button type="button" class="preset-btn" data-med="11, 9, 7, 5, 3">2. Đảo ngược (11, 9, 7, 5, 3)</button>
+              <button type="button" class="preset-btn" data-med="7, 11, 3, 5, 9">3. Xáo vị trí (7, 11, 3, 5, 9)</button>
+              <button type="button" class="preset-btn" data-med="7, 31, 3, 5, 9">4. Đổi cực đại → 31 (7, 31, 3, 5, 9)</button>
+            </div>
+
+            <div class="custom-input-row">
+              <label for="med-input">Hoặc tự nhập đúng 5 số (cách nhau bằng dấu phẩy):</label>
+              <input id="med-input" type="text" value="3, 5, 7, 9, 11" />
+            </div>
+
+            <div class="sandbox-results" id="med-results"></div>
+            <div class="sandbox-verdict" id="med-verdict" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <span class="eyebrow">Hệ thống 5 biện pháp sư phạm (Chương 2 · Đề cương nộp cuối)</span>
+            <h3>Mỗi biện pháp phát triển biểu hiện năng lực nào theo Thông tư 32/2018?</h3>
+          </div>
+          <button type="button" class="btn-secondary btn-sm" data-open-doc="Q26_Day_hoc">Xem thiết kế dạy học Q26</button>
+        </div>
+        <div class="measures-grid" id="measures-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 5: WORKPLAN ==================== -->
+    <section id="view-workplan" class="view-section" hidden>
+      <div class="section-intro">
+        <h2>Bảng Điều khiển Tiến độ Đề án (62 thẻ từ <code>11_DE_CUONG_NGHIEN_CUU</code>)</h2>
+        <p>Đồng bộ tự động từ thuộc tính <code>trang_thai</code> trong từng thẻ Obsidian. Bấm vào bất kỳ dòng nào để xem câu hỏi định hướng và hồ sơ minh chứng của mục đó.</p>
+      </div>
+
+      <div class="status-summary-bar" id="wp-summary"></div>
+
+      <div class="filter-bar">
+        <div class="pill-group" id="wp-status-pills"></div>
+        <div class="pill-group" id="wp-folder-pills"></div>
+      </div>
+
+      <div class="card">
+        <div class="table-wrap" tabindex="0" aria-label="Bảng tiến độ các mục đề án">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Mục</th>
+                <th scope="col">Tên công việc</th>
+                <th scope="col">Đợt</th>
+                <th scope="col">Trạng thái</th>
+                <th scope="col">Xử lý hiện tại (Codex)</th>
+                <th scope="col">Thao tác</th>
+              </tr>
+            </thead>
+            <tbody id="wp-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Tự động trích xuất read-only từ kho Obsidian <code>NGHIEN_CUU_DE_AN_NGUYEN_KHANH_LINH</code> · Không sửa đổi tài liệu gốc · Không công khai file PDF bản quyền.</p>
+      <p id="footer-meta"></p>
+    </div>
+  </footer>
+
+  <!-- Native accessible modal dialog for reading original Codex Obsidian notes -->
+  <dialog id="doc-modal" class="doc-modal" closedby="any" aria-labelledby="modal-title">
+    <div class="modal-shell">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow" id="modal-eyebrow">Phiếu gốc Obsidian</span>
+          <h1 class="modal-title" id="modal-title">Chi tiết tài liệu</h1>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="modal-close" aria-label="Đóng cửa sổ">✕</button>
+        </form>
+      </div>
+      <div class="modal-meta" id="modal-meta"></div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
+
